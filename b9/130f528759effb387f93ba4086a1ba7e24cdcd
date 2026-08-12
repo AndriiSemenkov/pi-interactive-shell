@@ -1,0 +1,35 @@
+tests/headless-monitor.test.ts
+  s_e42fdaf5cc9ca3::t_b66bfde7cd9f12 6
+tests/overlay-render.test.ts
+  s_e42fdaf5cc9ca3::t_8767f562cde016 5
+tests/session-query.test.ts
+  s_e42fdaf5cc9ca3::t_2283718dd66c41 6
+tests/spawn.test.ts
+  s_e42fdaf5cc9ca3::t_1de5d7c59ed251 6
+tool-schema.ts
+  s_61fd52344ce981::t_acedc7e984f66a 5-8
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.14",
+  "base_commit_sha": "b9130f528759effb387f93ba4086a1ba7e24cdcd",
+  "prompts": {},
+  "sessions": {
+    "s_61fd52344ce981": {
+      "agent_id": {
+        "tool": "pi",
+        "id": "019ff0dc-94fa-7516-94e8-545f10a94733",
+        "model": "kimi-k3"
+      },
+      "human_author": "Andrii Semenkov <andriis@ext.inditex.com>"
+    },
+    "s_e42fdaf5cc9ca3": {
+      "agent_id": {
+        "tool": "pi",
+        "id": "019ff57c-6801-7111-a0a8-89e0a5da7171",
+        "model": "kimi-k3"
+      },
+      "human_author": "Andrii Semenkov <andriis@ext.inditex.com>"
+    }
+  }
+}
